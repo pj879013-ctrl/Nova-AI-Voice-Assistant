@@ -1,0 +1,7 @@
+
+streamlit
+SpeechRecognition
+pyttsx3
+PyAudio
+word2number
+ddgs==9.16.1
